@@ -9,6 +9,7 @@ This project provides OpenAPI specs for automating against the ThousandEyes API 
 - [Integration Configuration](#integration-configuration)
 - [OpenAPIs](#openapis)
   - [`thousandeyes-latest.json`](#thousandeyes-latestjson)
+  - [`thousandeyes-7.0.120.json`](#thousandeyes-70120json)
   - [`thousandeyes-7.0.105.json`](#thousandeyes-70105json)
 - [Studio Projects](#studio-projects)
   - [ThousandEyes Project](#thousandeyes-project)
@@ -27,7 +28,7 @@ This project provides OpenAPI specs for automating against the ThousandEyes API 
 | Requirement | Version |
 |---|---|
 | Itential Platform | 6.x |
-| ThousandEyes API | v7.0.105 |
+| ThousandEyes API | v7.0.120 |
 | ThousandEyes Integration Model | Required to build automation against the OpenAPI specs |
 
 ## Integration Configuration
@@ -61,12 +62,13 @@ The instance's `authentication`/`server` properties should look like this once c
 
 | Spec | Version | Operations | Description |
 |---|---|---|---|
-| [`thousandeyes-latest.json`](./OpenAPIs/thousandeyes-latest.json) | latest (curated) | 32 | Actively-maintained spec, trimmed to 32 of 328 upstream operations — see breakdown below |
+| [`thousandeyes-latest.json`](./OpenAPIs/thousandeyes-latest.json) | latest (curated) | 32 | Actively-maintained spec, trimmed to 32 of 342 upstream operations — see breakdown below |
+| [`thousandeyes-7.0.120.json`](./OpenAPIs/thousandeyes-7.0.120.json) | 7.0.120 | 342 | Full spec for ThousandEyes API v7.0.120 (342 operations) |
 | [`thousandeyes-7.0.105.json`](./OpenAPIs/thousandeyes-7.0.105.json) | 7.0.105 | 328 | Full spec for ThousandEyes API v7.0.105 (328 operations) |
 
 ### `thousandeyes-latest.json`
 
-Actively-maintained spec (`x-vendor-api-version: 7.0.105`). Trimmed to 32 of 328 upstream operations covering common CRUD for automation.
+Actively-maintained spec (`x-vendor-api-version: 7.0.120`). Trimmed to 32 of 342 upstream operations covering common CRUD for automation.
 
 Resources included, by category:
 
@@ -75,6 +77,10 @@ Resources included, by category:
 - **Alerts**: List, Get alert instances; List, Create, Get, Update, Delete alert rules
 - **Labels**: List, Create, Get, Update, Delete (endpoint agent labels)
 - **Tags**: List, Create, Get, Update, Delete
+
+### `thousandeyes-7.0.120.json`
+
+Full vendor spec for ThousandEyes API v7.0.120 (342 operations) — the vendor's complete API surface, covering every test type (BGP, DNS, DNSSEC, FTP, SIP, Voice, Web Transaction, API, and more), test results, endpoint agents, dashboards, credentials, Traffic Insights, Cloud Insights, and administration. Operations are unchanged from the vendor's published spec; only `info.title` and the security definitions are normalized to a single `BearerAuth` scheme. See `thousandeyes-latest.json` above for the curated subset if you just need common CRUD automation.
 
 ### `thousandeyes-7.0.105.json`
 
